@@ -2,6 +2,12 @@ Welcome to the vj-accordion-steps wiki!
 ## What is Vj Accordion Steps?
 This is a jQuery Plugin of Accordion as Steps with Individual Steps Validation and Optional Reset Steps in final step
 
+## Features
+* Validation/ Custom functions "Before/ After" Changing step.
+* Changing respective step on clicking Title of step.
+* Managing Steps Flow i.e Preventing "Next step" on trying before completing "Current step".
+* Completed steps can be accessible by clicking on Title of step. Also, Custom Functions called on going to upper level step by clicking on step header. 
+
 ## How to use?
 1. Including script
 2. Html
